@@ -1,0 +1,1176 @@
+{
+  "version": "gender-v1",
+  "exercise_count": 146,
+  "unique_pairs": 131,
+  "source": "Original generated photographs with manually reviewed AI-generated counterpart images. Illustrative thumbnails, not certified demonstrations.",
+  "exercises": [
+    {
+      "name": "Crunch abdominal",
+      "muscle_group": "Abdominales",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/crunch-abdominal.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/crunch-abdominal.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/crunch-abdominal.svg"
+    },
+    {
+      "name": "Crunch en polea",
+      "muscle_group": "Abdominales",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/crunch-en-polea.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/crunch-en-polea.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/crunch-en-polea.svg"
+    },
+    {
+      "name": "Elevación de piernas",
+      "muscle_group": "Abdominales",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-de-piernas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/elevacion-de-piernas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-de-piernas.svg"
+    },
+    {
+      "name": "Plancha abdominal",
+      "muscle_group": "Abdominales",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/plancha-frontal.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/plancha-frontal.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/plancha-frontal.svg"
+    },
+    {
+      "name": "Aducción de cadera en máquina",
+      "muscle_group": "Aductores",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/aduccion-de-cadera-en-maquina.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/aduccion-de-cadera-en-maquina.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/aduccion-de-cadera-en-maquina.svg"
+    },
+    {
+      "name": "Zancada lateral",
+      "muscle_group": "Aductores",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/zancada-lateral.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/zancada-lateral.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/zancada-lateral.svg"
+    },
+    {
+      "name": "Curl 21",
+      "muscle_group": "Bíceps",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-21.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-21.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-21.svg"
+    },
+    {
+      "name": "Curl alterno con mancuernas",
+      "muscle_group": "Bíceps",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-alterno-con-mancuernas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-alterno-con-mancuernas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-alterno-con-mancuernas.svg"
+    },
+    {
+      "name": "Curl araña",
+      "muscle_group": "Bíceps",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-arana.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-arana.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-arana.svg"
+    },
+    {
+      "name": "Curl bayesiano",
+      "muscle_group": "Bíceps",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-bayesiano.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-bayesiano.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-bayesiano.svg"
+    },
+    {
+      "name": "Curl bíceps con barra",
+      "muscle_group": "Bíceps",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-21.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-21.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-21.svg"
+    },
+    {
+      "name": "Curl en polea baja",
+      "muscle_group": "Bíceps",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-en-polea-baja.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-en-polea-baja.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-en-polea-baja.svg"
+    },
+    {
+      "name": "Curl inclinado",
+      "muscle_group": "Bíceps",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-inclinado.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-inclinado.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-inclinado.svg"
+    },
+    {
+      "name": "Curl martillo",
+      "muscle_group": "Bíceps",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-martillo.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-martillo.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-martillo.svg"
+    },
+    {
+      "name": "Curl martillo cruzado",
+      "muscle_group": "Bíceps",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-martillo-cruzado.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-martillo-cruzado.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-martillo-cruzado.svg"
+    },
+    {
+      "name": "Curl predicador",
+      "muscle_group": "Bíceps",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-predicador.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-predicador.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-predicador.svg"
+    },
+    {
+      "name": "Curl unilateral en polea",
+      "muscle_group": "Bíceps",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-unilateral-en-polea.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-unilateral-en-polea.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-unilateral-en-polea.svg"
+    },
+    {
+      "name": "Curl Zottman",
+      "muscle_group": "Bíceps",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-zottman.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-zottman.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-zottman.svg"
+    },
+    {
+      "name": "Dead bug",
+      "muscle_group": "Core",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/dead-bug.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/dead-bug.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/dead-bug.svg"
+    },
+    {
+      "name": "Elevación de piernas colgado",
+      "muscle_group": "Core",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-de-piernas-colgado.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/elevacion-de-piernas-colgado.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-de-piernas-colgado.svg"
+    },
+    {
+      "name": "Farmer walk",
+      "muscle_group": "Core",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/farmer-walk.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/farmer-walk.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/farmer-walk.svg"
+    },
+    {
+      "name": "Pallof press",
+      "muscle_group": "Core",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/pallof-press.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/pallof-press.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/pallof-press.svg"
+    },
+    {
+      "name": "Plancha frontal",
+      "muscle_group": "Core",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/plancha-frontal.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/plancha-frontal.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/plancha-frontal.svg"
+    },
+    {
+      "name": "Plancha lateral",
+      "muscle_group": "Core",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/plancha-lateral.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/plancha-lateral.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/plancha-lateral.svg"
+    },
+    {
+      "name": "Rueda abdominal",
+      "muscle_group": "Core",
+      "equipment": "Rueda",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/rueda-abdominal.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/rueda-abdominal.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/rueda-abdominal.svg"
+    },
+    {
+      "name": "Extensión de cuádriceps",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-de-cuadriceps.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/extension-de-cuadriceps.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-de-cuadriceps.svg"
+    },
+    {
+      "name": "Extensión de cuádriceps unilateral",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-de-cuadriceps-unilateral.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/extension-de-cuadriceps-unilateral.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-de-cuadriceps-unilateral.svg"
+    },
+    {
+      "name": "Hack squat",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-hack.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/sentadilla-hack.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-hack.svg"
+    },
+    {
+      "name": "Prensa de piernas",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/prensa-inclinada.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/prensa-inclinada.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/prensa-inclinada.svg"
+    },
+    {
+      "name": "Prensa inclinada",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/prensa-inclinada.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/prensa-inclinada.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/prensa-inclinada.svg"
+    },
+    {
+      "name": "Prensa unilateral",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/prensa-unilateral.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/prensa-unilateral.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/prensa-unilateral.svg"
+    },
+    {
+      "name": "Sentadilla con barra",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/sentadilla-trasera.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-trasera.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-trasera.svg"
+    },
+    {
+      "name": "Sentadilla española",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Banda",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/sentadilla-espanola.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-espanola.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-espanola.svg"
+    },
+    {
+      "name": "Sentadilla frontal",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-frontal.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/sentadilla-frontal.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-frontal.svg"
+    },
+    {
+      "name": "Sentadilla goblet",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Mancuerna",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/sentadilla-goblet.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-goblet.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-goblet.svg"
+    },
+    {
+      "name": "Sentadilla hack",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-hack.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/sentadilla-hack.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-hack.svg"
+    },
+    {
+      "name": "Sentadilla trasera",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/sentadilla-trasera.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-trasera.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-trasera.svg"
+    },
+    {
+      "name": "Sissy squat",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sissy-squat.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/sissy-squat.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sissy-squat.svg"
+    },
+    {
+      "name": "Step-up",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/step-up.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/step-up.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/step-up.svg"
+    },
+    {
+      "name": "Zancada búlgara",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/zancada-bulgara.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/zancada-bulgara.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/zancada-bulgara.svg"
+    },
+    {
+      "name": "Zancada caminando",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/zancada-caminando.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/zancada-caminando.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/zancada-caminando.svg"
+    },
+    {
+      "name": "Zancadas",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/zancada-caminando.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/zancada-caminando.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/zancada-caminando.svg"
+    },
+    {
+      "name": "Burpee",
+      "muscle_group": "Cuerpo completo",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/burpee.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/burpee.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/burpee.svg"
+    },
+    {
+      "name": "Empuje de trineo",
+      "muscle_group": "Cuerpo completo",
+      "equipment": "Trineo",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/empuje-de-trineo.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/empuje-de-trineo.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/empuje-de-trineo.svg"
+    },
+    {
+      "name": "Kettlebell swing",
+      "muscle_group": "Cuerpo completo",
+      "equipment": "Kettlebell",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/kettlebell-swing.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/kettlebell-swing.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/kettlebell-swing.svg"
+    },
+    {
+      "name": "Peso muerto convencional",
+      "muscle_group": "Cuerpo completo",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/peso-muerto-convencional.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-convencional.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-convencional.svg"
+    },
+    {
+      "name": "Peso muerto sumo",
+      "muscle_group": "Cuerpo completo",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-sumo.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/peso-muerto-sumo.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-sumo.svg"
+    },
+    {
+      "name": "Thruster",
+      "muscle_group": "Cuerpo completo",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/thruster.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/thruster.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/thruster.svg"
+    },
+    {
+      "name": "Dominadas",
+      "muscle_group": "Espalda",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/dominadas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/dominadas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/dominadas.svg"
+    },
+    {
+      "name": "Dominadas neutras",
+      "muscle_group": "Espalda",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/dominadas-neutras.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/dominadas-neutras.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/dominadas-neutras.svg"
+    },
+    {
+      "name": "Dominadas supinas",
+      "muscle_group": "Espalda",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/dominadas-supinas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/dominadas-supinas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/dominadas-supinas.svg"
+    },
+    {
+      "name": "Jalón al pecho",
+      "muscle_group": "Espalda",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jalon-al-pecho.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/jalon-al-pecho.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jalon-al-pecho.svg"
+    },
+    {
+      "name": "Jalón con brazos rectos",
+      "muscle_group": "Espalda",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jalon-con-brazos-rectos.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/jalon-con-brazos-rectos.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jalon-con-brazos-rectos.svg"
+    },
+    {
+      "name": "Jalón neutro",
+      "muscle_group": "Espalda",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/jalon-neutro.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jalon-neutro.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jalon-neutro.svg"
+    },
+    {
+      "name": "Jalón unilateral en polea",
+      "muscle_group": "Espalda",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jalon-unilateral-en-polea.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/jalon-unilateral-en-polea.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jalon-unilateral-en-polea.svg"
+    },
+    {
+      "name": "Pullover con mancuerna",
+      "muscle_group": "Espalda",
+      "equipment": "Mancuerna",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/pullover-con-mancuerna.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/pullover-con-mancuerna.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/pullover-con-mancuerna.svg"
+    },
+    {
+      "name": "Pullover en polea",
+      "muscle_group": "Espalda",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jalon-con-brazos-rectos.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/jalon-con-brazos-rectos.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jalon-con-brazos-rectos.svg"
+    },
+    {
+      "name": "Rack pull",
+      "muscle_group": "Espalda",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/rack-pull.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/rack-pull.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/rack-pull.svg"
+    },
+    {
+      "name": "Remo con barra",
+      "muscle_group": "Espalda",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-con-barra.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/remo-con-barra.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-con-barra.svg"
+    },
+    {
+      "name": "Remo con mancuerna",
+      "muscle_group": "Espalda",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/remo-con-mancuerna.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-con-mancuerna.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-con-mancuerna.svg"
+    },
+    {
+      "name": "Remo en máquina",
+      "muscle_group": "Espalda",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-en-maquina.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/remo-en-maquina.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-en-maquina.svg"
+    },
+    {
+      "name": "Remo en polea",
+      "muscle_group": "Espalda",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-gironda.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/remo-gironda.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-gironda.svg"
+    },
+    {
+      "name": "Remo Gironda",
+      "muscle_group": "Espalda",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-gironda.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/remo-gironda.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-gironda.svg"
+    },
+    {
+      "name": "Remo Meadows",
+      "muscle_group": "Espalda",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-meadows.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/remo-meadows.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-meadows.svg"
+    },
+    {
+      "name": "Remo pecho apoyado con mancuernas",
+      "muscle_group": "Espalda",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-pecho-apoyado-con-mancuernas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/remo-pecho-apoyado-con-mancuernas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-pecho-apoyado-con-mancuernas.svg"
+    },
+    {
+      "name": "Remo Pendlay",
+      "muscle_group": "Espalda",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-pendlay.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/remo-pendlay.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-pendlay.svg"
+    },
+    {
+      "name": "Remo T",
+      "muscle_group": "Espalda",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-t.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/remo-t.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-t.svg"
+    },
+    {
+      "name": "Remo unilateral en polea",
+      "muscle_group": "Espalda",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/remo-unilateral-en-polea.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-unilateral-en-polea.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-unilateral-en-polea.svg"
+    },
+    {
+      "name": "Curl femoral sentado",
+      "muscle_group": "Femoral",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-femoral-sentado.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-femoral-sentado.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-femoral-sentado.svg"
+    },
+    {
+      "name": "Curl femoral tumbado",
+      "muscle_group": "Femoral",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-femoral-tumbado.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-femoral-tumbado.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-femoral-tumbado.svg"
+    },
+    {
+      "name": "Peso muerto rumano",
+      "muscle_group": "Femoral",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-rumano-con-barra.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/peso-muerto-rumano-con-barra.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-rumano-con-barra.svg"
+    },
+    {
+      "name": "Elevación de gemelo unilateral",
+      "muscle_group": "Gemelos",
+      "equipment": "Mancuerna",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/elevacion-de-gemelo-unilateral.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-de-gemelo-unilateral.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-de-gemelo-unilateral.svg"
+    },
+    {
+      "name": "Elevación de gemelos de pie",
+      "muscle_group": "Gemelos",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/elevacion-de-gemelos-de-pie.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-de-gemelos-de-pie.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-de-gemelos-de-pie.svg"
+    },
+    {
+      "name": "Elevación de gemelos en prensa",
+      "muscle_group": "Gemelos",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/elevacion-de-gemelos-en-prensa.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-de-gemelos-en-prensa.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-de-gemelos-en-prensa.svg"
+    },
+    {
+      "name": "Elevación de gemelos sentado",
+      "muscle_group": "Gemelos",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-de-gemelos-sentado.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/elevacion-de-gemelos-sentado.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-de-gemelos-sentado.svg"
+    },
+    {
+      "name": "Abducción de cadera",
+      "muscle_group": "Glúteos",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/abduccion-de-cadera-en-maquina.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/abduccion-de-cadera-en-maquina.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/abduccion-de-cadera-en-maquina.svg"
+    },
+    {
+      "name": "Abducción de cadera en máquina",
+      "muscle_group": "Glúteos",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/abduccion-de-cadera-en-maquina.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/abduccion-de-cadera-en-maquina.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/abduccion-de-cadera-en-maquina.svg"
+    },
+    {
+      "name": "Abducción de cadera en polea",
+      "muscle_group": "Glúteos",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/abduccion-de-cadera-en-polea.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/abduccion-de-cadera-en-polea.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/abduccion-de-cadera-en-polea.svg"
+    },
+    {
+      "name": "Hip thrust",
+      "muscle_group": "Glúteos",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/hip-thrust-con-barra.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/hip-thrust-con-barra.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/hip-thrust-con-barra.svg"
+    },
+    {
+      "name": "Hip thrust con barra",
+      "muscle_group": "Glúteos",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/hip-thrust-con-barra.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/hip-thrust-con-barra.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/hip-thrust-con-barra.svg"
+    },
+    {
+      "name": "Hip thrust en máquina",
+      "muscle_group": "Glúteos",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/hip-thrust-en-maquina.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/hip-thrust-en-maquina.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/hip-thrust-en-maquina.svg"
+    },
+    {
+      "name": "Hip thrust unilateral",
+      "muscle_group": "Glúteos",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/hip-thrust-unilateral.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/hip-thrust-unilateral.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/hip-thrust-unilateral.svg"
+    },
+    {
+      "name": "Patada de glúteo en polea",
+      "muscle_group": "Glúteos",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/patada-de-gluteo-en-polea.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/patada-de-gluteo-en-polea.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/patada-de-gluteo-en-polea.svg"
+    },
+    {
+      "name": "Puente de glúteo",
+      "muscle_group": "Glúteos",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/puente-de-gluteo.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/puente-de-gluteo.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/puente-de-gluteo.svg"
+    },
+    {
+      "name": "Sentadilla sumo",
+      "muscle_group": "Glúteos",
+      "equipment": "Mancuerna",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/sentadilla-sumo.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-sumo.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/sentadilla-sumo.svg"
+    },
+    {
+      "name": "Elevación frontal con disco",
+      "muscle_group": "Hombros",
+      "equipment": "Disco",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-frontal-con-disco.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/elevacion-frontal-con-disco.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-frontal-con-disco.svg"
+    },
+    {
+      "name": "Elevación lateral en máquina",
+      "muscle_group": "Hombros",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/elevacion-lateral-en-maquina.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-lateral-en-maquina.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-lateral-en-maquina.svg"
+    },
+    {
+      "name": "Elevación lateral inclinada",
+      "muscle_group": "Hombros",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-lateral-inclinada.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/elevacion-lateral-inclinada.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-lateral-inclinada.svg"
+    },
+    {
+      "name": "Elevación lateral sentado",
+      "muscle_group": "Hombros",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/elevacion-lateral-sentado.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-lateral-sentado.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevacion-lateral-sentado.svg"
+    },
+    {
+      "name": "Elevaciones laterales",
+      "muscle_group": "Hombros",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevaciones-laterales.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/elevaciones-laterales.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevaciones-laterales.svg"
+    },
+    {
+      "name": "Elevaciones laterales en polea",
+      "muscle_group": "Hombros",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/elevaciones-laterales-en-polea.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevaciones-laterales-en-polea.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/elevaciones-laterales-en-polea.svg"
+    },
+    {
+      "name": "Face pull",
+      "muscle_group": "Hombros",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/face-pull.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/face-pull.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/face-pull.svg"
+    },
+    {
+      "name": "Pájaros",
+      "muscle_group": "Hombros",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/pajaros.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/pajaros.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/pajaros.svg"
+    },
+    {
+      "name": "Pájaros en peck deck",
+      "muscle_group": "Hombros",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/pajaros-en-peck-deck.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/pajaros-en-peck-deck.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/pajaros-en-peck-deck.svg"
+    },
+    {
+      "name": "Press Arnold",
+      "muscle_group": "Hombros",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-arnold.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-arnold.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-arnold.svg"
+    },
+    {
+      "name": "Press hombros con mancuernas",
+      "muscle_group": "Hombros",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-hombros-con-mancuernas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-hombros-con-mancuernas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-hombros-con-mancuernas.svg"
+    },
+    {
+      "name": "Press militar",
+      "muscle_group": "Hombros",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-militar-sentado-con-barra.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-militar-sentado-con-barra.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-militar-sentado-con-barra.svg"
+    },
+    {
+      "name": "Press militar sentado con barra",
+      "muscle_group": "Hombros",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-militar-sentado-con-barra.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-militar-sentado-con-barra.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-militar-sentado-con-barra.svg"
+    },
+    {
+      "name": "Press unilateral landmine",
+      "muscle_group": "Hombros",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-unilateral-landmine.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-unilateral-landmine.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-unilateral-landmine.svg"
+    },
+    {
+      "name": "Remo al mentón con cuerda",
+      "muscle_group": "Hombros",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-al-menton-con-cuerda.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/remo-al-menton-con-cuerda.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/remo-al-menton-con-cuerda.svg"
+    },
+    {
+      "name": "Y-raise en banco inclinado",
+      "muscle_group": "Hombros",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/y-raise-en-banco-inclinado.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/y-raise-en-banco-inclinado.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/y-raise-en-banco-inclinado.svg"
+    },
+    {
+      "name": "Buenos días",
+      "muscle_group": "Isquiotibiales",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/buenos-dias.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/buenos-dias.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/buenos-dias.svg"
+    },
+    {
+      "name": "Curl femoral de pie unilateral",
+      "muscle_group": "Isquiotibiales",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-femoral-de-pie-unilateral.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-femoral-de-pie-unilateral.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-femoral-de-pie-unilateral.svg"
+    },
+    {
+      "name": "Nordic curl",
+      "muscle_group": "Isquiotibiales",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/nordic-curl.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/nordic-curl.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/nordic-curl.svg"
+    },
+    {
+      "name": "Peso muerto rumano con barra",
+      "muscle_group": "Isquiotibiales",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-rumano-con-barra.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/peso-muerto-rumano-con-barra.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-rumano-con-barra.svg"
+    },
+    {
+      "name": "Peso muerto rumano con mancuernas",
+      "muscle_group": "Isquiotibiales",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/peso-muerto-rumano-con-mancuernas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-rumano-con-mancuernas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-rumano-con-mancuernas.svg"
+    },
+    {
+      "name": "Pull-through",
+      "muscle_group": "Isquiotibiales",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/pull-through.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/pull-through.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/pull-through.svg"
+    },
+    {
+      "name": "Aperturas con mancuernas",
+      "muscle_group": "Pecho",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/aperturas-con-mancuernas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/aperturas-con-mancuernas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/aperturas-con-mancuernas.svg"
+    },
+    {
+      "name": "Aperturas en polea",
+      "muscle_group": "Pecho",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/aperturas-en-polea.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/aperturas-en-polea.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/aperturas-en-polea.svg"
+    },
+    {
+      "name": "Aperturas inclinadas con mancuernas",
+      "muscle_group": "Pecho",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/aperturas-inclinadas-con-mancuernas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/aperturas-inclinadas-con-mancuernas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/aperturas-inclinadas-con-mancuernas.svg"
+    },
+    {
+      "name": "Cruce de poleas alto",
+      "muscle_group": "Pecho",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/cruce-de-poleas-alto.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/cruce-de-poleas-alto.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/cruce-de-poleas-alto.svg"
+    },
+    {
+      "name": "Cruce de poleas bajo",
+      "muscle_group": "Pecho",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/cruce-de-poleas-bajo.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/cruce-de-poleas-bajo.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/cruce-de-poleas-bajo.svg"
+    },
+    {
+      "name": "Flexiones",
+      "muscle_group": "Pecho",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/flexiones.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/flexiones.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/flexiones.svg"
+    },
+    {
+      "name": "Flexiones con lastre",
+      "muscle_group": "Pecho",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/flexiones-con-lastre.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/flexiones-con-lastre.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/flexiones-con-lastre.svg"
+    },
+    {
+      "name": "Fondos para pecho",
+      "muscle_group": "Pecho",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/fondos-para-pecho.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/fondos-para-pecho.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/fondos-para-pecho.svg"
+    },
+    {
+      "name": "Press banca con barra",
+      "muscle_group": "Pecho",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-banca-con-barra.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-banca-con-barra.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-banca-con-barra.svg"
+    },
+    {
+      "name": "Press convergente",
+      "muscle_group": "Pecho",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-convergente.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-convergente.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-convergente.svg"
+    },
+    {
+      "name": "Press declinado con barra",
+      "muscle_group": "Pecho",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-declinado-con-barra.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-declinado-con-barra.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-declinado-con-barra.svg"
+    },
+    {
+      "name": "Press declinado con mancuernas",
+      "muscle_group": "Pecho",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-declinado-con-mancuernas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-declinado-con-mancuernas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-declinado-con-mancuernas.svg"
+    },
+    {
+      "name": "Press en máquina",
+      "muscle_group": "Pecho",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-en-maquina.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-en-maquina.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-en-maquina.svg"
+    },
+    {
+      "name": "Press inclinado con barra",
+      "muscle_group": "Pecho",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-inclinado-con-barra.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-inclinado-con-barra.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-inclinado-con-barra.svg"
+    },
+    {
+      "name": "Press inclinado con mancuernas",
+      "muscle_group": "Pecho",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-inclinado-con-mancuernas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-inclinado-con-mancuernas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-inclinado-con-mancuernas.svg"
+    },
+    {
+      "name": "Press inclinado en multipower",
+      "muscle_group": "Pecho",
+      "equipment": "Multipower",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-inclinado-en-multipower.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-inclinado-en-multipower.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-inclinado-en-multipower.svg"
+    },
+    {
+      "name": "Press plano con mancuernas",
+      "muscle_group": "Pecho",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-plano-con-mancuernas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-plano-con-mancuernas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-plano-con-mancuernas.svg"
+    },
+    {
+      "name": "Press plano en multipower",
+      "muscle_group": "Pecho",
+      "equipment": "Multipower",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-plano-en-multipower.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-plano-en-multipower.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-plano-en-multipower.svg"
+    },
+    {
+      "name": "Press unilateral en máquina",
+      "muscle_group": "Pecho",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-unilateral-en-maquina.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-unilateral-en-maquina.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-unilateral-en-maquina.svg"
+    },
+    {
+      "name": "Extensión de tríceps en polea",
+      "muscle_group": "Tríceps",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-de-triceps-en-polea.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/extension-de-triceps-en-polea.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-de-triceps-en-polea.svg"
+    },
+    {
+      "name": "Extensión por encima de la cabeza con cuerda",
+      "muscle_group": "Tríceps",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-por-encima-de-la-cabeza-con-cuerda.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/extension-por-encima-de-la-cabeza-con-cuerda.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-por-encima-de-la-cabeza-con-cuerda.svg"
+    },
+    {
+      "name": "Extensión tríceps por encima cabeza",
+      "muscle_group": "Tríceps",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-por-encima-de-la-cabeza-con-cuerda.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/extension-por-encima-de-la-cabeza-con-cuerda.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-por-encima-de-la-cabeza-con-cuerda.svg"
+    },
+    {
+      "name": "Extensión unilateral en polea",
+      "muscle_group": "Tríceps",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-unilateral-en-polea.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/extension-unilateral-en-polea.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-unilateral-en-polea.svg"
+    },
+    {
+      "name": "Fondos en paralelas",
+      "muscle_group": "Tríceps",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/fondos-en-paralelas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/fondos-en-paralelas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/fondos-en-paralelas.svg"
+    },
+    {
+      "name": "Fondos entre bancos",
+      "muscle_group": "Tríceps",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/fondos-entre-bancos.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/fondos-entre-bancos.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/fondos-entre-bancos.svg"
+    },
+    {
+      "name": "Fondos para tríceps",
+      "muscle_group": "Tríceps",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/fondos-en-paralelas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/fondos-en-paralelas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/fondos-en-paralelas.svg"
+    },
+    {
+      "name": "JM press",
+      "muscle_group": "Tríceps",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jm-press.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/jm-press.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jm-press.svg"
+    },
+    {
+      "name": "Press cerrado",
+      "muscle_group": "Tríceps",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-cerrado.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-cerrado.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-cerrado.svg"
+    },
+    {
+      "name": "Press francés",
+      "muscle_group": "Tríceps",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-frances-con-barra-z.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-frances-con-barra-z.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-frances-con-barra-z.svg"
+    },
+    {
+      "name": "Press francés con barra Z",
+      "muscle_group": "Tríceps",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-frances-con-barra-z.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-frances-con-barra-z.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-frances-con-barra-z.svg"
+    },
+    {
+      "name": "Press inclinado convergente en máquina",
+      "muscle_group": "Pecho",
+      "equipment": "Máquina",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-inclinado-convergente-en-maquina.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/press-inclinado-convergente-en-maquina.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/press-inclinado-convergente-en-maquina.svg"
+    },
+    {
+      "name": "Jalón al pecho agarre supino",
+      "muscle_group": "Espalda",
+      "equipment": "Polea",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/jalon-al-pecho-agarre-supino.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jalon-al-pecho-agarre-supino.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/jalon-al-pecho-agarre-supino.svg"
+    },
+    {
+      "name": "Curl concentrado con mancuerna",
+      "muscle_group": "Bíceps",
+      "equipment": "Mancuerna",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-concentrado-con-mancuerna.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/curl-concentrado-con-mancuerna.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/curl-concentrado-con-mancuerna.svg"
+    },
+    {
+      "name": "Extensión unilateral de tríceps con mancuerna",
+      "muscle_group": "Tríceps",
+      "equipment": "Mancuerna",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/extension-unilateral-de-triceps-con-mancuerna.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-unilateral-de-triceps-con-mancuerna.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-unilateral-de-triceps-con-mancuerna.svg"
+    },
+    {
+      "name": "Zancada inversa con mancuernas",
+      "muscle_group": "Cuádriceps",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/zancada-inversa-con-mancuernas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/zancada-inversa-con-mancuernas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/zancada-inversa-con-mancuernas.svg"
+    },
+    {
+      "name": "Peso muerto rumano unilateral con mancuernas",
+      "muscle_group": "Isquiotibiales",
+      "equipment": "Mancuernas",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/peso-muerto-rumano-unilateral-con-mancuernas.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-rumano-unilateral-con-mancuernas.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-rumano-unilateral-con-mancuernas.svg"
+    },
+    {
+      "name": "Peso muerto con barra hexagonal",
+      "muscle_group": "Cuerpo completo",
+      "equipment": "Barra",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-con-barra-hexagonal.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/peso-muerto-con-barra-hexagonal.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/peso-muerto-con-barra-hexagonal.svg"
+    },
+    {
+      "name": "Crunch inverso",
+      "muscle_group": "Core",
+      "equipment": "Peso corporal",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/crunch-inverso.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/crunch-inverso.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/crunch-inverso.svg"
+    },
+    {
+      "name": "Extensión lumbar en banco de 45 grados",
+      "muscle_group": "Espalda",
+      "equipment": "Banco",
+      "male": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-lumbar-en-banco-de-45-grados.svg",
+      "female": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/gender-v1/extension-lumbar-en-banco-de-45-grados.svg",
+      "original": "https://dennysivan2892-ai.github.io/VICBANGFIT-Downloads/exercise-photos/v1/extension-lumbar-en-banco-de-45-grados.svg"
+    }
+  ]
+}
